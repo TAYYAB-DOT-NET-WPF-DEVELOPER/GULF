@@ -63,6 +63,16 @@ const ARTICLES = [
 
 const CATEGORIES = ["All", "Event", "New Projects", "Announcement", "Press Release"];
 
+function ArticleImage({ article }) {
+  const { t } = useTranslation();
+  return (
+    <figure className="mb-5">
+      <img src={`/images/NewsUpdates${article.id}.png`} alt="" loading="lazy" className="aspect-[3/2] w-full rounded object-cover" />
+      <figcaption className="mt-2 text-xs text-slate-600">{t("illustrative_photo")}</figcaption>
+    </figure>
+  );
+}
+
 function ArticleMeta({ article }) {
   const { t, i18n } = useTranslation();
   const date = new Intl.DateTimeFormat(i18n.resolvedLanguage, { dateStyle: "medium", timeZone: "UTC", calendar: "gregory" });
@@ -120,11 +130,12 @@ export default function News() {
               {t("newsPage.heading")}
             </h1>
           </div>
-          <img src="/images/Union.png" alt="Gulf Al Olaya General Contracting" className="h-auto w-full max-w-[600px] lg:justify-self-end xl:mt-[88px]" />
+          <img src="/images/colorlogo.png" alt="Gulf Al Olaya General Contracting" className="h-auto w-full max-w-[372px] lg:justify-self-end xl:mt-[88px]" />
         </section>
 
         <section aria-label={t("newsPage.featured")} className="mx-auto max-w-[1440px] px-5 pb-20 sm:px-8 xl:pb-[155px] xl:pe-8 xl:ps-[121px]">
-          <article className="border-s-4 border-[#f17124] bg-white p-6 lg:p-10">
+          <article className="grid items-center gap-6 border-s-4 border-[#f17124] bg-white p-6 lg:grid-cols-2 lg:gap-10 lg:p-10">
+            <ArticleImage article={lead} />
             <div className="min-w-0">
               <ArticleMeta article={lead} />
               <h2 className="mt-5 text-xl font-medium leading-tight text-black xl:mt-8 xl:text-[24px]">{lead.title}</h2>
@@ -136,6 +147,7 @@ export default function News() {
             {[articles[1], articles[3]].map(article => (
               <article key={article.id} className="min-w-0 border-s-4 border-[#f17124] bg-white p-6">
                 <div>
+                  <ArticleImage article={article} />
                   <ArticleMeta article={article} />
                   <h2 className="mt-3 text-lg font-bold leading-snug">{article.title}</h2>
                   <ArticleDisclosure article={article} />
@@ -168,6 +180,7 @@ export default function News() {
             {filtered.map(article => (
               <article key={article.id} className="min-w-0 rounded-2xl border border-black/10 p-3">
                 <div className="px-1 pb-4 pt-4">
+                  <ArticleImage article={article} />
                   <ArticleMeta article={article} />
                   <h3 className="mt-3 text-lg font-medium leading-snug text-black">{article.title}</h3>
                   <ArticleDisclosure article={article} />

@@ -45,7 +45,7 @@ export default function Careers() {
                     />
                 </div>
                 <div className="absolute inset-0 bg-[#0f2d45]/65" />
-                <Header overlay logoType="color" />
+                <Header overlay />
 
                 <div className="relative z-10 flex min-h-[550px] items-center md:min-h-[80vh] pt-24 md:pt-32 pb-20">
                     <div className="mx-auto max-w-6xl px-4 w-full">

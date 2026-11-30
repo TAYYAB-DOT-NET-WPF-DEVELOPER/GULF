@@ -83,7 +83,7 @@ export default function ExecutiveManagement() {
           />
         </div>
         <div className="absolute inset-0 bg-black/50" />
-        <Header overlay logoType="color" />
+        <Header overlay />
         <div className="relative z-10 pt-24 md:pt-32 pb-20">
           <div className="mx-auto max-w-6xl px-4">
             <div className="flex min-h-[650px] items-center md:min-h-screen">

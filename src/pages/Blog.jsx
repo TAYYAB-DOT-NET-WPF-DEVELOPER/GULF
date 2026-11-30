@@ -80,7 +80,7 @@ export default function Blog() {
                             </h1>
                         </div>
                         <div className="md:col-span-5 flex justify-end">
-                            <img src="/images/Union.png" alt="Gulf Al Olaya Logo" className="w-full max-w-[400px] opacity-90" />
+                            <img src="/images/colorlogo.png" alt="Gulf Al Olaya Logo" className="w-full max-w-[400px] opacity-90" />
                         </div>
                     </div>
                 </div>

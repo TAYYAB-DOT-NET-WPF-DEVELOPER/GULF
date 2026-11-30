@@ -124,7 +124,7 @@ export default function About() {
         </div>
 
         {/* overlay */}
-        <div className="absolute inset-0 bg-black/50 lg:bg-transparent lg:bg-[linear-gradient(90deg,rgba(0,0,0,.65),transparent)] rtl:lg:bg-[linear-gradient(270deg,rgba(0,0,0,.65),transparent)]" />
+        <div className="absolute inset-0 bg-[#0a1727]/65" />
 
         {/* header over hero */}
         <Header overlay home />
@@ -158,14 +158,6 @@ export default function About() {
           Our Purpose. Our 'Why'. (center section)
          ========================================================= */}
       <section className="relative w-full bg-white overflow-hidden py-12 lg:min-h-[390px] lg:py-9">
-        {/* Decorative Wireframe Triangles */}
-        <svg className="absolute left-[-2%] top-[10%] pointer-events-none opacity-80" width="300" height="180" viewBox="0 0 100 100" preserveAspectRatio="none">
-          <polygon points="0,50 100,0 80,100" fill="none" stroke="#f26522" strokeWidth="0.5" />
-        </svg>
-        <svg className="absolute right-[-5%] top-[0%] pointer-events-none opacity-80" width="350" height="350" viewBox="0 0 100 100" preserveAspectRatio="none">
-          <polygon points="30,100 100,10 100,100" fill="none" stroke="#f26522" strokeWidth="0.5" />
-        </svg>
-
         <div className="relative z-10 mx-auto max-w-[1150px] px-4 text-center">
           <h2 className="text-[36px] font-bold text-[#18324e] lg:text-[54px] tracking-tight">
             {t(purposeBanner?.headline) || t("about_story_title", "Our Purpose. Our 'Why'.")}
