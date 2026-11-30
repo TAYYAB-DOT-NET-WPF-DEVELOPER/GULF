@@ -562,12 +562,31 @@ function FilterRow({ label, open, onToggle, children }) {
   );
 }
 
+const projectIllustrations = {
+  "Civil Engineering": "/images/Civil works division.png",
+  "Mechanical Division": "/images/Mechnical1.jpg",
+  "Electrical Division": "/images/Electrical division.png",
+  "Transmission Lines": "/images/Transmission1.jpg",
+  "Industrial Piping": "/images/Industrial Piping.jpg",
+};
+
 function ProjectCard({ p }) {
   const { t } = useTranslation();
+  const image = p.featuredImageUrl || projectIllustrations[p.businessLine];
   const tags = p.categories && Array.isArray(p.categories) ? p.categories : [];
 
   return (
     <div className="group overflow-hidden bg-slate-100 text-start">
+      {image && (
+        <figure className="relative">
+          <img src={getImageUrl(image)} alt="" loading="lazy" className="aspect-[5/3] w-full object-cover" />
+          {!p.featuredImageUrl && (
+            <figcaption className="absolute end-3 bottom-3 rounded bg-[#16355d] px-2 py-1 text-xs text-white">
+              {t("illustrative_photo")}
+            </figcaption>
+          )}
+        </figure>
+      )}
       <div className="flex min-h-36 flex-col justify-center border-s-4 border-[#f26522] bg-[#16355d] p-5 sm:p-8">
           <div className="flex flex-wrap gap-2 mb-2">
             {tags.map((tag) => (

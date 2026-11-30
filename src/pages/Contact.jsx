@@ -104,9 +104,9 @@ export default function Contact() {
 
             <div className="md:col-span-6 flex justify-end">
               <img
-                src="/images/Union.png"
+                src="/images/colorlogo.png"
                 alt="Gulf Al Olaya"
-                className="w-full max-w-[520px] opacity-95"
+                className="w-full max-w-[372px]"
                 draggable={false}
               />
             </div>

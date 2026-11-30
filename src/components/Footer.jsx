@@ -25,7 +25,7 @@ export default function Footer() {
       <div className="mx-auto grid max-w-[1200px] gap-8 px-5 py-8 lg:min-h-[380px] lg:w-[calc(100%-3rem)] lg:grid-cols-2 lg:gap-0 lg:px-0 lg:py-[30px]">
         <div className="grid min-w-0 items-start gap-5 sm:grid-cols-[145px_minmax(0,1fr)] lg:grid-cols-[174px_minmax(0,1fr)] lg:pt-8">
           <Link to="/" className="w-fit" aria-label={t("brand_name")}>
-            <img src="/images/logo.png" alt={t("brand_name")} className="h-auto w-[126px]" />
+            <img src="/images/colorlogo.png" alt={t("brand_name")} className="box-content h-auto w-[126px] rounded-md bg-white px-2 py-1" />
           </Link>
           <div className="min-w-0 lg:pr-10">
             <Link to="/news" className="text-sm font-bold hover:underline">{t("footer_latest_update")}</Link>

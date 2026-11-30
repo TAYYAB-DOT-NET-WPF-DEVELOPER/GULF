@@ -25,11 +25,10 @@ const mobileNavClass = ({ isActive }) =>
   `text-lg font-normal tracking-wide py-4 border-b border-white/10 transition ${isActive ? "text-orange-500" : "text-white"
   }`;
 
-export default function Header({ overlay = false, theme = 'dark', logoType, home = false, flat = false }) {
+export default function Header({ overlay = false, theme = 'dark', home = false, flat = false }) {
   const { t, i18n } = useTranslation();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const isLight = theme === 'light';
-  const showColorLogo = logoType === 'color' || isLight;
 
   useEffect(() => {
     document.documentElement.dir = i18n.dir(i18n.resolvedLanguage);
@@ -77,11 +76,11 @@ export default function Header({ overlay = false, theme = 'dark', logoType, home
         <div className={home ? "mx-auto max-w-[1228px] px-4" : "mx-auto max-w-6xl px-4"}>
           <div className={home ? "flex items-center justify-between py-5 xl:items-end xl:pe-[26px] xl:pt-[26px]" : "flex items-center justify-between py-5 md:py-7"}>
             {/* LOGO */}
-            <Link to="/" className="flex min-w-0 items-center gap-3">
+            <Link to="/" className="inline-flex min-w-0 items-center rounded-md bg-white px-2 py-1">
               <img
-                src={showColorLogo ? "/images/colorlogo.png" : "/images/logo.png"}
+                src="/images/colorlogo.png"
                 alt="Gulf Al Olaya"
-                className={home ? "h-auto w-[132px] max-w-full object-contain min-[375px]:w-[150px] xl:relative xl:-top-[5px] xl:w-[188px]" : "h-9 w-auto max-w-full object-contain xl:h-12"}
+                className={home ? "h-auto w-[132px] max-w-full object-contain min-[375px]:w-[150px] xl:w-[188px]" : "h-9 w-auto max-w-full object-contain xl:h-12"}
               />
             </Link>
 
@@ -185,9 +184,9 @@ export default function Header({ overlay = false, theme = 'dark', logoType, home
       >
         <div className="flex h-full min-h-0 flex-col p-4 sm:p-6">
           <div className="mb-4 flex shrink-0 items-center justify-between gap-3 sm:mb-8">
-            <Link to="/" onClick={closeMenu}>
+            <Link to="/" onClick={closeMenu} className="rounded-md bg-white px-2 py-1">
               <img
-                src="/images/logo.png"
+                src="/images/colorlogo.png"
                 alt="Gulf Al Olaya"
                 className="h-9 w-auto max-w-full object-contain"
               />
