@@ -1,14 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 225">
   <defs>
-    <path id="star" d="M0-5 1.12-1.55 4.76-1.55 1.82.59 2.94 4.05 0 1.91-2.94 4.05-1.82.59-4.76-1.55-1.12-1.55Z" fill="#fff"/>
-    <pattern id="stars" x="1" y="1" width="21" height="26.9" patternUnits="userSpaceOnUse">
-      <use href="#star" x="9.5" y="12.45"/>
-      <use href="#star" x="20" y="25.9"/>
-      <use href="#star" x="-1" y="25.9"/>
-    </pattern>
+    <path id="star" d="M0-5 1.12-1.55 4.76-1.55 1.82.59 2.94 4.05 0 1.91-2.94 4.05-1.82.59-4.76-1.55-1.12-1.55Z"/>
+    <g id="five"><use href="#star" x="0"/><use href="#star" x="21"/><use href="#star" x="42"/><use href="#star" x="63"/><use href="#star" x="84"/></g>
+    <g id="six"><use href="#star" x="0"/><use href="#star" x="21"/><use href="#star" x="42"/><use href="#star" x="63"/><use href="#star" x="84"/><use href="#star" x="105"/></g>
   </defs>
   <path fill="#fff" d="M0 0h300v225H0z"/>
   <path stroke="#b31942" stroke-width="17.3077" d="M0 8.654h300M0 43.269h300M0 77.885h300M0 112.5h300M0 147.115h300M0 181.731h300M0 216.346h300"/>
   <path fill="#0a3161" d="M0 0h126v121.154H0z"/>
-  <path fill="url(#stars)" d="M5 0h116v121.154H5z"/>
+  <g fill="#fff">
+    <use href="#six" x="10.5" y="6.73"/>
+    <use href="#five" x="21" y="20.19"/>
+    <use href="#six" x="10.5" y="33.65"/>
+    <use href="#five" x="21" y="47.11"/>
+    <use href="#six" x="10.5" y="60.57"/>
+    <use href="#five" x="21" y="74.03"/>
+    <use href="#six" x="10.5" y="87.49"/>
+    <use href="#five" x="21" y="100.95"/>
+    <use href="#six" x="10.5" y="114.41"/>
+  </g>
 </svg>
