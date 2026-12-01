@@ -3,7 +3,7 @@ import { Link, NavLink } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 
 const languages = [
-  { code: "en", name: "English" },
+  { code: "en", name: "English", flag: "us" },
   { code: "ur", name: "اردو", flag: "pk" },
   { code: "ar", name: "العربية", flag: "sa" },
   { code: "fr", name: "Français", flag: "fr" },
